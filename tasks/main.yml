@@ -2,7 +2,7 @@
 ---
 # tasks file for test
 - name: hostname
-  command: hostname
+  command: echo hiiii
   register: oo
 
 - name: debug
